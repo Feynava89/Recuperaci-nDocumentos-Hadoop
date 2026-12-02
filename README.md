@@ -20,10 +20,23 @@ Proyecto de recuperación de información desarrollado con Java y Apache Hadoop 
 El proyecto se compone de seis etapas:
 
 1-Bolsa de palabras (Bag of Words): contabiliza las apariciones de cada término dentro de cada documento.
+
+
+
 2-Frecuencia de términos (TF): calcula la frecuencia relativa de cada palabra respecto al total de términos del documento.
+
+
+
 3-Índice invertido: agrupa los documentos en los que aparece cada palabra y almacena sus valores TF.
+
+
+
 4-TF-IDF: calcula la importancia de cada término considerando su frecuencia en el documento y su distribución en toda la colección. Los vectores resultantes se normalizan.
+
+
 5-Similitud del coseno: compara los vectores TF-IDF de los documentos para determinar qué tan similares son.
+
+
 6-Consulta y recuperación: permite buscar términos, identificar el documento con mayor frecuencia relativa y recuperar los documentos más similares.
 
 **Estructura del proyecto**
